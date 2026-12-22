@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "channel": "stable",
+  "version": "1.7.1",
+  "tag": "v1.7.1",
+  "release_date": "2026-12-22",
+  "min_ota_version": "1.7.0",
+  "os_base_id": "yocto-mickledore-6.1-txmp1571-v1",
+  "release_notes_md": "test",
+  "assets": {
+    "full": {
+      "filename": "update-1.7.1-release.tar.gz",
+      "url": "https://github.com/Ocean-LED-Marine-LTD/oceanbridge-firmware/releases/download/v1.7.1/update-1.7.1-release.tar.gz",
+      "sig_url": "https://github.com/Ocean-LED-Marine-LTD/oceanbridge-firmware/releases/download/v1.7.1/update-1.7.1-release.tar.gz.sig",
+      "size_bytes": 232339821,
+      "sha256": "1e6e2f528085a70d0940bfde24cf36e6f2fac175501e45aa478099075dca87aa",
+      "ext4_size_bytes": 1879048192,
+      "ext4_sha256": "10b16997d1a3a46f00a95a7345f9f899a4b79139e5a64fd2ee0e6f0130e1a931",
+      "uimage_sha256": "f99f25ddb9569045fdc6ea29f325b74afb78c8b43cdf5c78651823a4ca89952c",
+      "dtb_sha256": "43c2f79e00b379e8df9ad11be30ce3399c0a5de2b3abaa7c7b4c14f7d13b79eb"
+    },
+    "patch": {
+      "required_os_base_id": "yocto-mickledore-6.1-txmp1571-v1",
+      "min_base_version": "1.7.0",
+      "filename": "patch-1.7.1-release.tar.gz",
+      "url": "https://github.com/Ocean-LED-Marine-LTD/oceanbridge-firmware/releases/download/v1.7.1/patch-1.7.1-release.tar.gz",
+      "sig_url": "https://github.com/Ocean-LED-Marine-LTD/oceanbridge-firmware/releases/download/v1.7.1/patch-1.7.1-release.tar.gz.sig",
+      "size_bytes": 1227713,
+      "sha256": "33d03cdc61a3b2f6beae81f90b56674b9e2bb7cffd4f66bd7b4866c9554a9bd2"
+    }
+  }
+}
